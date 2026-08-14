@@ -1,0 +1,1807 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+html{
+    scroll-behavior: smooth;
+}
+body{
+    background-color: #f2f4f8;
+    
+}
+.navbar{
+    display: flex;
+    justify-content: space-between;
+    gap:30px;
+    padding: 10px 30px;
+    background-color: #ffff;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+    position: sticky;
+    top: 0;
+    z-index: 90;
+}
+.tombol{
+    display: flex;
+    gap:16px;
+}
+.login{
+    text-decoration: none;
+    color: #1a5bb8;
+  font-weight: 600;
+  font-size: 0.95rem;
+  margin: 12px;
+}
+.login:hover{
+    text-decoration: underline;
+}
+.belanja{
+   text-decoration: none;
+  background-color: #0c66e4;
+  color: #ffffff;
+  padding: 10px 20px;
+  border-radius: 8px;
+  font-weight: 600;
+  font-size: 0.95rem;
+  transition: background-color 0.2s;
+}
+.belanja:hover{
+    background-color:#0000ff
+}
+.tombol-utama:hover {
+  background-color: #0052cc;
+}
+
+.logo{
+    display: flex;
+    align-items: center;
+    gap:10px;
+    font-weight: 700;
+    font-size: 1.7rem;
+}
+.ikon-logo{
+   height: 46px;
+   width: auto;
+   object-fit: cover;
+}
+.navbar-menu{
+    display: flex;
+    gap:30px;
+}
+.navbar-list{
+    text-decoration: none;
+    font-weight: 500;
+    font-size: 0.95rem;
+    color:#555555;
+    margin-top: 12px;
+}
+.navbar-list:hover,navbar-list.aktif{
+ color:#1a5bb8;
+}
+.produk{
+    display: flex;
+    flex-wrap: wrap;
+}
+
+/* =========================
+   TOMBOL HAMBURGER
+========================= */
+
+.menu-toggle {
+    display: none;
+
+    border: none;
+    background: none;
+
+    font-size: 28px;
+    cursor: pointer;
+
+    color: #111;
+}
+
+
+/* =========================
+   SIDEBAR
+========================= */
+
+.sidebar {
+    position: fixed;
+
+    top: 0;
+    right: -280px;
+
+    width: 280px;
+    height: 100vh;
+
+    background-color: white;
+
+    padding: 70px 25px 30px;
+
+    display: flex;
+    flex-direction: column;
+
+    gap: 25px;
+
+    box-shadow: -5px 0 20px rgba(0, 0, 0, 0.15);
+
+    transition: right 0.3s ease;
+
+    z-index: 999;
+}
+
+
+/* SIDEBAR TERBUKA */
+
+.sidebar.active {
+    right: 0;
+}
+
+
+/* LINK SIDEBAR */
+
+.sidebar a {
+    text-decoration: none;
+
+    color: #333;
+
+    font-size: 18px;
+
+    font-weight: 600;
+
+    transition: 0.2s;
+}
+
+
+.sidebar a:hover {
+    color: #1565ff;
+}
+
+
+/* GARIS */
+
+.sidebar hr {
+    width: 100%;
+
+    border: none;
+
+    border-top: 1px solid #ddd;
+}
+
+
+/* TOMBOL X */
+
+.sidebar-close {
+    position: absolute;
+
+    top: 18px;
+    right: 20px;
+
+    border: none;
+
+    background: none;
+
+    font-size: 32px;
+
+    cursor: pointer;
+
+    color: #333;
+}
+
+
+/* =========================
+   RESPONSIVE HP
+========================= */
+
+@media (max-width: 768px) {
+
+    /* sembunyikan menu desktop */
+
+    .navbar-menu {
+        display: none;
+    }
+
+
+    /* sembunyikan tombol desktop */
+
+    .tombol {
+        display: none;
+    }
+
+
+    /* munculkan hamburger */
+
+    .menu-toggle {
+        display: block;
+    }
+
+
+    /* navbar */
+
+    .navbar {
+        padding: 10px 20px;
+    }
+
+}
+.hero {
+    min-height: 100vh;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 60px;
+
+    padding: 60px 10%;
+
+    background-color: #f2f4f8;
+}
+
+
+
+
+.hero-text {
+    flex: 1;
+    max-width: 500px;
+}
+
+.subjudul {
+    color: #1565ff;
+    font-size: 15px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 10px;
+}
+
+.hero-text h1 {
+    font-size: 55px;
+    line-height: 1.1;
+    margin-bottom: 20px;
+}
+
+.deskripsi {
+    color: #666;
+    font-size: 19px;
+    line-height: 1.6;
+    margin-bottom: 30px;
+}
+
+.tombol-hero a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 14px 28px;
+    border-radius: 20px; 
+    font-weight: bold;
+    text-decoration: none;
+    font-size: 16px;
+    transition: all 0.3s ease;
+}
+.btn-produk {
+    background-color: #0000ff; 
+    color: #ffffff;
+    border: 2px solid #0000ff;
+}
+
+
+.btn-produk-putih {
+    background-color: #ffffff;
+    color: #0000ff;
+    border: 2px solid transparent; 
+}
+
+
+.btn-produk:hover {
+    opacity: 0.9;
+}
+
+.btn-produk-putih:hover {
+    background-color: #f0f0f0;
+}
+
+.btn-produk:hover {
+    background-color: #0052cc;
+}
+
+
+
+
+.hero-image {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+    transition: transform 0.2s, box-shadow 0.2s;
+    cursor: pointer;
+}
+.hero-image:hover{
+     transform: translateY(-4px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+}
+
+.hero-image img {
+    width: 100%;
+    max-width: 500px;
+    height: auto;
+    object-fit: contain;
+      
+}
+
+
+.btn-produk{
+   background-color: blue;
+    color: white;
+    padding:15px 60px;
+    border-radius: 16px;
+    font-size: 20px;
+    font-weight: 700;
+    cursor: pointer;
+    text-decoration: none;
+    display: inline-block;
+    margin-top: 20px;
+   
+}
+
+
+
+.produk-section{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: 700;
+    font-size: larger;
+    margin: 30px;
+}
+.produk{
+    
+    display: grid;
+    grid-template-columns: repeat(4, 280px);
+    gap: 30px;
+    justify-content: center;
+}
+
+.card{
+    width: 280px;
+    background-color: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+.card:hover{
+    transform: translateY(-4px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+}
+
+.image{
+    width: 100%;
+    height: 220px;
+    overflow: hidden;
+    
+}
+.image img{
+   width: 100%;
+   height: 100%;
+   object-fit: cover;
+}
+.konten{
+    padding: 18px;
+}
+.brand{
+    color:#888;
+    font-size: 14px;
+}
+.konten h3{
+    margin-top: 10px;
+    font-size: 22px;
+    font-weight: bold;
+}
+.harga{
+    margin-top: 12px;
+    font-weight:bold;
+    color: #1565ff;
+    font-size: 20px;
+}
+.beli{
+    width: 100%;
+    margin-top: 18px;
+    height: 30px;
+    font-weight: bold;
+    color: white;
+    background-color: #1565ff;
+    border: none;
+    cursor: pointer;
+    
+}
+.tentang {
+    min-height: 80vh;
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 80px;
+
+    padding: 100px 10%;
+
+    background-color: #f2f4f8;
+}
+
+
+
+.tentang-foto {
+    flex: 1;
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+}
+
+
+.tentang-foto img {
+    width: 100%;
+
+    max-width: 450px;
+
+    height: 450px;
+
+    object-fit: cover;
+
+    border-radius: 25px;
+
+    box-shadow:
+        0 20px 50px rgba(0, 0, 0, 0.15);
+
+    transition:
+        transform 0.3s ease,
+        box-shadow 0.3s ease;
+}
+
+
+.tentang-foto img:hover {
+    transform: translateY(-8px);
+
+    box-shadow:
+        0 30px 60px rgba(0, 0, 0, 0.2);
+}
+
+
+
+
+
+.tentang-text {
+    flex: 1;
+
+    max-width: 550px;
+}
+
+
+.tentang-label {
+    color: #1565ff;
+
+    font-size: 14px;
+
+    font-weight: 700;
+
+    letter-spacing: 3px;
+
+    margin-bottom: 15px;
+}
+
+
+.tentang-text h2 {
+    font-size: 45px;
+
+    line-height: 1.15;
+
+    margin-bottom: 25px;
+
+    color: #111;
+}
+
+
+.tentang-deskripsi {
+    color: #666;
+
+    font-size: 17px;
+
+    line-height: 1.8;
+
+    margin-bottom: 30px;
+}
+
+
+
+
+
+.tentang-btn {
+    display: inline-flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    padding: 13px 25px;
+
+    background-color: #1565ff;
+
+    color: white;
+
+    border-radius: 10px;
+
+    text-decoration: none;
+
+    font-weight: 700;
+
+    transition: 0.2s;
+}
+
+
+.tentang-btn:hover {
+    background-color: #0052cc;
+
+    transform: translateY(-2px);
+}
+
+
+.popup-Latar {
+
+    position: fixed;
+
+    top: 0;
+    left: 0;
+
+    width: 100%;
+    height: 100vh;
+
+    background-color: rgba(0, 0, 0, 0.7);
+
+    display: none;
+
+    justify-content: center;
+    align-items: center;
+
+    padding: 20px;
+
+    z-index: 9999;
+}
+
+
+
+
+.Popup {
+
+    position: relative;
+
+    display: flex;
+
+    width: 100%;
+
+    max-width: 850px;
+
+    background-color: white;
+
+    border-radius: 20px;
+
+    overflow: hidden;
+
+    box-shadow:
+        0 20px 60px rgba(0, 0, 0, 0.3);
+}
+
+
+
+
+.Popup-tutup {
+
+    position: absolute;
+
+    top: 15px;
+    right: 15px;
+
+    width: 40px;
+    height: 40px;
+
+    border: none;
+
+    border-radius: 50%;
+
+    background-color: rgba(0, 0, 0, 0.08);
+
+    color: #333;
+
+    font-size: 25px;
+
+    cursor: pointer;
+
+    display: flex;
+
+    justify-content: center;
+    align-items: center;
+
+    z-index: 10;
+
+    transition: 0.2s ease;
+}
+
+
+.Popup-tutup:hover {
+
+    background-color: #1565ff;
+
+    color: white;
+
+    transform: rotate(90deg);
+}
+
+
+
+.Popup-Gambar {
+
+    flex: 1;
+
+    min-height: 450px;
+
+    display: flex;
+
+    justify-content: center;
+    align-items: center;
+
+    padding: 35px;
+
+    background-color: #f2f4f8;
+}
+
+
+
+ 
+
+.Popupgambar {
+
+    width: 100%;
+
+    max-width: 360px;
+
+    height: 360px;
+
+    object-fit: cover;
+
+    border-radius: 18px;
+
+    display: block;
+
+    box-shadow:
+        0 10px 25px rgba(0, 0, 0, 0.08);
+}
+
+
+
+
+.popup-list {
+
+    flex: 1;
+
+    padding: 55px 40px;
+
+    display: flex;
+
+    flex-direction: column;
+
+    justify-content: center;
+}
+
+
+
+
+.Popup-Brand {
+
+    color: #1565ff;
+
+    font-size: 14px;
+
+    font-weight: 700;
+
+    letter-spacing: 3px;
+
+    margin-bottom: 12px;
+}
+
+
+
+
+.Popup-judul {
+
+    color: #111;
+
+    font-size: 32px;
+
+    line-height: 1.2;
+
+    margin-bottom: 15px;
+}
+
+
+
+
+.Popup-Harga {
+
+    color: #1565ff;
+
+    font-size: 24px;
+
+    font-weight: 700;
+
+    margin-bottom: 20px;
+}
+
+
+
+
+.Popup-Teks {
+
+    color: #666;
+
+    font-size: 16px;
+
+    line-height: 1.7;
+
+    margin-bottom: 30px;
+}
+
+
+
+
+.Popup-Beli {
+
+    width: 100%;
+
+    padding: 14px 20px;
+
+    border: none;
+
+    border-radius: 10px;
+
+    background-color: #1565ff;
+
+    color: white;
+
+    font-size: 16px;
+
+    font-weight: 700;
+
+    cursor: pointer;
+
+    transition: 0.2s ease;
+}
+
+
+.Popup-Beli:hover {
+
+    background-color: #0052cc;
+
+    transform: translateY(-2px);
+}
+
+
+
+.footer {
+    background-color: #0f172a;
+    color: white;
+
+    padding: 60px 10% 20px;
+}
+
+
+
+
+.footer-container {
+
+    display: flex;
+
+    justify-content: space-between;
+
+    gap: 60px;
+
+    max-width: 1200px;
+
+    margin: auto;
+}
+
+
+
+
+.footer-brand {
+
+    flex: 2;
+
+    max-width: 450px;
+}
+
+
+.footer-logo {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 12px;
+
+    margin-bottom: 15px;
+
+   
+}
+
+
+.footer-logo img {
+
+    width: 45px;
+
+    height: 45px;
+
+    object-fit: contain;
+
+    
+}
+
+
+.footer-logo h2 {
+
+    font-size: 26px;
+
+    margin: 0;
+}
+
+
+.footer-brand p {
+
+    color: #cbd5e1;
+
+    line-height: 1.7;
+
+    font-size: 15px;
+}
+
+
+
+
+.footer-menu,
+.footer-kontak {
+
+    flex: 1;
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 12px;
+}
+
+
+.footer-menu h3,
+.footer-kontak h3 {
+
+    font-size: 17px;
+
+    margin-bottom: 8px;
+
+    color: white;
+}
+
+
+.footer-menu a,
+.footer-kontak a {
+
+    color: #cbd5e1;
+
+    text-decoration: none;
+
+    font-size: 15px;
+
+    transition: 0.2s;
+}
+
+
+.footer-menu a:hover,
+.footer-kontak a:hover {
+
+    color: #3b82f6;
+
+    transform: translateX(4px);
+}
+
+
+
+
+.footer-bottom {
+
+    max-width: 1200px;
+
+    margin: 50px auto 0;
+
+    padding-top: 20px;
+
+    border-top: 1px solid #334155;
+
+    display: flex;
+
+    justify-content: space-between;
+
+    gap: 20px;
+
+    color: #94a3b8;
+
+    font-size: 14px;
+}
+
+
+@media (max-width: 768px) {
+
+    .Popup {
+
+        flex-direction: column;
+
+        max-width: 500px;
+
+        max-height: 90vh;
+
+        overflow-y: auto;
+    }
+
+
+    .Popup-Gambar {
+
+        min-height: auto;
+
+        padding: 25px;
+    }
+
+
+    .Popupgambar {
+
+        width: 100%;
+
+        max-width: 280px;
+
+        height: 280px;
+    }
+
+
+    .popup-list {
+
+        padding: 30px 25px;
+    }
+
+
+    .Popup-judul {
+
+        font-size: 26px;
+    }
+
+
+    .Popup-Harga {
+
+        font-size: 21px;
+    }
+
+
+    .Popup-Teks {
+
+        font-size: 15px;
+    }
+
+}
+
+@media (max-width: 700px) {
+
+    .footer {
+
+        padding: 50px 7% 20px;
+    }
+
+
+    .footer-container {
+
+        flex-direction: column;
+
+        gap: 35px;
+    }
+
+
+    .footer-brand {
+
+        max-width: none;
+    }
+
+
+    .footer-bottom {
+
+        flex-direction: column;
+
+        text-align: center;
+
+        margin-top: 40px;
+    }
+
+}
+
+@media (max-width: 450px) {
+
+    .popup-Latar {
+
+        padding: 12px;
+    }
+
+
+    .Popup {
+
+        border-radius: 15px;
+    }
+
+
+    .Popupgambar {
+
+        max-width: 230px;
+
+        height: 230px;
+    }
+
+
+    .popup-list {
+
+        padding: 25px 20px;
+    }
+
+
+    .Popup-judul {
+
+        font-size: 23px;
+    }
+
+}
+/* =========================================================
+   RESPONSIVE DESIGN KOTSUKA STORE
+   Ganti semua @media lama dengan bagian ini
+========================================================= */
+
+
+/* =========================================================
+   TABLET / LAPTOP KECIL
+   Maksimal 1200px
+========================================================= */
+
+@media (max-width: 1200px) {
+
+    /* =========================
+       NAVBAR
+    ========================= */
+
+    .navbar {
+        padding: 10px 25px;
+    }
+
+    .navbar-menu {
+        gap: 20px;
+    }
+
+    .tombol {
+        gap: 12px;
+    }
+
+
+    /* =========================
+       HERO
+    ========================= */
+
+    .hero {
+        gap: 40px;
+        padding: 60px 7%;
+    }
+
+    .hero-text h1 {
+        font-size: 48px;
+    }
+
+    .hero-image img {
+        max-width: 440px;
+    }
+
+
+    /* =========================
+       PRODUK
+    ========================= */
+
+    .produk {
+        grid-template-columns: repeat(3, 280px);
+        gap: 25px;
+    }
+
+
+    /* =========================
+       TENTANG
+    ========================= */
+
+    .tentang {
+        gap: 60px;
+        padding: 90px 7%;
+    }
+
+    .tentang-text h2 {
+        font-size: 40px;
+    }
+
+
+    /* =========================
+       FOOTER
+    ========================= */
+
+    .footer {
+        padding-left: 7%;
+        padding-right: 7%;
+    }
+
+}
+
+
+/* =========================================================
+   TABLET
+   Maksimal 900px
+========================================================= */
+
+@media (max-width: 900px) {
+
+    /* =========================
+       NAVBAR
+    ========================= */
+
+    .navbar {
+        padding: 10px 20px;
+    }
+
+    .navbar-menu {
+        gap: 15px;
+    }
+
+    .navbar-list {
+        font-size: 14px;
+    }
+
+    .login {
+        margin: 5px;
+        font-size: 14px;
+    }
+
+    .belanja {
+        padding: 9px 14px;
+        font-size: 14px;
+    }
+
+
+    /* =========================
+       HERO
+    ========================= */
+
+    .hero {
+        gap: 30px;
+        padding: 60px 5%;
+    }
+
+    .hero-text h1 {
+        font-size: 42px;
+    }
+
+    .deskripsi {
+        font-size: 17px;
+    }
+
+    .hero-image img {
+        max-width: 380px;
+    }
+
+
+    /* =========================
+       PRODUK
+    ========================= */
+
+    .produk {
+        grid-template-columns: repeat(2, 280px);
+        gap: 25px;
+    }
+
+
+    /* =========================
+       TENTANG
+    ========================= */
+
+    .tentang {
+        gap: 40px;
+        padding: 80px 5%;
+    }
+
+    .tentang-text h2 {
+        font-size: 36px;
+    }
+
+    .tentang-deskripsi {
+        font-size: 16px;
+    }
+
+
+    /* =========================
+       POPUP
+    ========================= */
+
+    .Popup {
+        max-width: 760px;
+    }
+
+}
+
+
+/* =========================================================
+   HP / MOBILE
+   Maksimal 768px
+========================================================= */
+
+@media (max-width: 768px) {
+
+    /* =========================
+       NAVBAR
+    ========================= */
+
+    .navbar {
+        padding: 10px 18px;
+    }
+
+    .logo {
+        font-size: 1.4rem;
+    }
+
+    .ikon-logo {
+        height: 38px;
+    }
+
+    .navbar-menu {
+        display: none;
+    }
+
+    .tombol {
+        display: none;
+    }
+
+    .menu-toggle {
+        display: block;
+        border: none;
+        background: none;
+        font-size: 27px;
+        line-height: 1;
+        cursor: pointer;
+        color: #111;
+        padding: 5px;
+    }
+
+
+    /* =========================
+       SIDEBAR
+    ========================= */
+
+    .sidebar {
+        width: 280px;
+        right: -280px;
+    }
+
+    .sidebar.active {
+        right: 0;
+    }
+
+
+    /* =========================
+       HERO
+    ========================= */
+
+    .hero {
+        min-height: auto;
+
+        flex-direction: column;
+
+        justify-content: center;
+        align-items: center;
+
+        gap: 45px;
+
+        padding: 70px 20px;
+
+        text-align: center;
+    }
+
+    .hero-text {
+        width: 100%;
+        max-width: 600px;
+    }
+
+    .subjudul {
+        font-size: 13px;
+        letter-spacing: 2px;
+    }
+
+    .hero-text h1 {
+        font-size: 42px;
+        line-height: 1.1;
+    }
+
+    .deskripsi {
+        font-size: 17px;
+        line-height: 1.6;
+    }
+
+    .tombol-hero {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-wrap: wrap;
+        gap: 12px;
+    }
+
+    .tombol-hero a {
+        padding: 13px 22px;
+        font-size: 15px;
+    }
+
+    .hero-image {
+        width: 100%;
+        flex: none;
+
+        box-shadow: none;
+    }
+
+    .hero-image img {
+        width: 100%;
+        max-width: 380px;
+    }
+
+
+    /* =========================
+       JUDUL PRODUK
+    ========================= */
+
+    .produk-section {
+        margin: 45px 20px 30px;
+        text-align: center;
+    }
+
+    .produk-section h2 {
+        font-size: 30px;
+    }
+
+
+    /* =========================
+       GRID PRODUK
+    ========================= */
+
+    .produk {
+        width: 100%;
+
+        grid-template-columns:
+            repeat(2, minmax(0, 280px));
+
+        justify-content: center;
+
+        gap: 20px;
+
+        padding: 0 20px 70px;
+    }
+
+    .card {
+        width: 100%;
+        max-width: 280px;
+    }
+
+
+    /* =========================
+       TENTANG
+    ========================= */
+
+    .tentang {
+        min-height: auto;
+
+        flex-direction: column;
+
+        gap: 45px;
+
+        padding: 80px 20px;
+
+        text-align: center;
+    }
+
+    .tentang-foto {
+        width: 100%;
+    }
+
+    .tentang-foto img {
+        width: 100%;
+        max-width: 350px;
+        height: auto;
+        aspect-ratio: 1 / 1;
+    }
+
+    .tentang-text {
+        width: 100%;
+        max-width: 600px;
+    }
+
+    .tentang-label {
+        font-size: 13px;
+    }
+
+    .tentang-text h2 {
+        font-size: 35px;
+    }
+
+    .tentang-deskripsi {
+        font-size: 16px;
+        line-height: 1.7;
+    }
+
+
+    /* =========================
+       POPUP
+    ========================= */
+
+    .Popup {
+        width: 95%;
+
+        max-width: 500px;
+
+        flex-direction: column;
+
+        max-height: 90vh;
+
+        overflow-y: auto;
+
+        border-radius: 18px;
+    }
+
+    .Popup-Gambar {
+        width: 100%;
+
+        min-height: auto;
+
+        padding: 25px;
+    }
+
+    .Popupgambar {
+        width: 100%;
+
+        max-width: 280px;
+
+        height: 280px;
+    }
+
+    .popup-list {
+        width: 100%;
+
+        padding: 25px;
+    }
+
+    .Popup-judul {
+        font-size: 27px;
+    }
+
+    .Popup-Harga {
+        font-size: 21px;
+    }
+
+    .Popup-Teks {
+        font-size: 15px;
+        line-height: 1.6;
+    }
+
+    .Popup-Beli {
+        padding: 13px;
+    }
+
+
+    /* =========================
+       FOOTER
+    ========================= */
+
+    .footer {
+        padding: 50px 25px 20px;
+    }
+
+    .footer-container {
+        flex-direction: column;
+        gap: 35px;
+    }
+
+    .footer-brand {
+        width: 100%;
+        max-width: 600px;
+    }
+
+    .footer-menu,
+    .footer-kontak {
+        width: 100%;
+    }
+
+    .footer-bottom {
+        flex-direction: column;
+
+        align-items: center;
+
+        text-align: center;
+
+        gap: 10px;
+
+        margin-top: 40px;
+    }
+
+}
+
+
+/* =========================================================
+   HP KECIL
+   Maksimal 600px
+========================================================= */
+
+@media (max-width: 600px) {
+
+    /* =========================
+       NAVBAR
+    ========================= */
+
+    .navbar {
+        padding: 9px 15px;
+    }
+
+    .ikon-logo {
+        height: 35px;
+    }
+
+    .logo {
+        font-size: 1.25rem;
+    }
+
+
+    /* =========================
+       HERO
+    ========================= */
+
+    .hero {
+        padding: 60px 15px;
+        gap: 35px;
+    }
+
+    .subjudul {
+        font-size: 12px;
+    }
+
+    .hero-text h1 {
+        font-size: 36px;
+    }
+
+    .deskripsi {
+        font-size: 16px;
+    }
+
+    .tombol-hero {
+        width: 100%;
+        flex-direction: column;
+    }
+
+    .tombol-hero a {
+        width: 100%;
+        max-width: 320px;
+    }
+
+    .hero-image img {
+        max-width: 330px;
+    }
+
+
+    /* =========================
+       PRODUK
+    ========================= */
+
+    .produk-section {
+        margin: 40px 15px 25px;
+    }
+
+    .produk-section h2 {
+        font-size: 28px;
+    }
+
+    .produk {
+        grid-template-columns: 1fr;
+
+        gap: 25px;
+
+        padding: 0 15px 60px;
+    }
+
+    .card {
+        width: 100%;
+        max-width: 340px;
+
+        margin: 0 auto;
+    }
+
+    .image {
+        height: 230px;
+    }
+
+
+    /* =========================
+       TENTANG
+    ========================= */
+
+    .tentang {
+        gap: 35px;
+
+        padding: 65px 15px;
+    }
+
+    .tentang-foto img {
+        max-width: 300px;
+    }
+
+    .tentang-text h2 {
+        font-size: 31px;
+    }
+
+    .tentang-deskripsi {
+        font-size: 15px;
+    }
+
+    .tentang-btn {
+        width: 100%;
+        max-width: 300px;
+    }
+
+
+    /* =========================
+       POPUP
+    ========================= */
+
+    .popup-Latar {
+        padding: 12px;
+    }
+
+    .Popup {
+        width: 100%;
+
+        max-width: 430px;
+
+        border-radius: 15px;
+    }
+
+    .Popup-Gambar {
+        padding: 20px;
+    }
+
+    .Popupgambar {
+        max-width: 230px;
+        height: 230px;
+    }
+
+    .popup-list {
+        padding: 20px;
+    }
+
+    .Popup-Brand {
+        font-size: 12px;
+    }
+
+    .Popup-judul {
+        font-size: 23px;
+    }
+
+    .Popup-Harga {
+        font-size: 20px;
+    }
+
+
+    /* =========================
+       FOOTER
+    ========================= */
+
+    .footer {
+        padding: 45px 20px 20px;
+    }
+
+    .footer-logo h2 {
+        font-size: 23px;
+    }
+
+    .footer-brand p {
+        font-size: 14px;
+    }
+
+    .footer-bottom {
+        font-size: 13px;
+    }
+
+}
+
+
+/* =========================================================
+   HP SANGAT KECIL
+   Maksimal 400px
+========================================================= */
+
+@media (max-width: 400px) {
+
+    /* =========================
+       HERO
+    ========================= */
+
+    .hero {
+        padding-left: 12px;
+        padding-right: 12px;
+    }
+
+    .hero-text h1 {
+        font-size: 32px;
+    }
+
+    .deskripsi {
+        font-size: 15px;
+    }
+
+    .hero-image img {
+        max-width: 290px;
+    }
+
+
+    /* =========================
+       CARD
+    ========================= */
+
+    .produk {
+        padding-left: 12px;
+        padding-right: 12px;
+    }
+
+    .card {
+        max-width: 100%;
+    }
+
+
+    /* =========================
+       TENTANG
+    ========================= */
+
+    .tentang {
+        padding-left: 12px;
+        padding-right: 12px;
+    }
+
+    .tentang-text h2 {
+        font-size: 28px;
+    }
+
+
+    /* =========================
+       POPUP
+    ========================= */
+
+    .Popupgambar {
+        max-width: 200px;
+        height: 200px;
+    }
+
+    .popup-list {
+        padding: 18px;
+    }
+
+    .Popup-judul {
+        font-size: 21px;
+    }
+
+    .Popup-Teks {
+        font-size: 14px;
+    }
+
+}

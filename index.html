@@ -1,0 +1,648 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Toko Risyad Store</title>
+    <link rel="stylesheet" href="belajar.css">
+</head>
+<body>
+<header class="navbar" id="">
+   
+
+
+  <div class="logo">
+    <img src="image/logop.png" alt="logo kotsuka" class="ikon-logo">
+    <span class="nama-brand">Kotsuka</span>
+  </div>
+ 
+  <nav class="navbar-menu">
+    <a href="#Hero" class="navbar-list aktif">Beranda</a>
+    <a href="#Produk" class="navbar-list">Produk</a>
+    <a href="#Tentang" class="navbar-list">Tentang</a>
+    <a href="#Kontak" class="navbar-list">Kontak</a>
+  </nav>
+  
+  <div class="tombol">
+    <a href="sosmed.html" class="login">Login</a>
+    <a href="#Produk" class="belanja">Belanja Sekarang</a>
+  </div>
+
+  
+    <button class="menu-toggle" onclick="bukaMenu()">
+        ☰
+    </button>
+</header>
+
+<div class="sidebar" id="sidebar">
+
+    <button class="sidebar-close" onclick="tutupMenu()">
+        ×
+    </button>
+
+    <a href="#Hero">Beranda</a>
+    <a href="#Produk">Produk</a>
+    <a href="#Tentang">Tentang</a>
+    <a href="#Kontak">Kontak</a>
+
+    <hr>
+
+    <a href="sosmed.html">Login</a>
+    <a href="#Produk">Belanja Sekarang</a>
+
+</div>
+
+<section class="hero" id="Hero">
+
+    <div class="hero-text">
+
+        <p class="subjudul">
+            SELAMAT DATANG DI
+        </p>
+
+        <h1>
+            Kotsuka Store
+        </h1>
+
+        <p class="deskripsi">
+            Kenyamananmu adalah prioritas kami.
+            <br> Kualitas nomer satu, Diatas segala nya.
+        </p>
+
+      <div class="tombol-hero">
+          <a href="#Produk" class="btn-produk">
+            Lihat Produk
+        </a>
+        <a href="#Tentang" class="btn-produk-putih">Tentang Kami</a>
+      </div>
+
+    </div>
+    
+       <div class="hero-image" onclick="BukaPopup(
+        'image/Kotsuka Hiking.avif',
+        'Kotsuka Free Run',
+        'Rp 300.000',
+        'Kotsuka Free Run dibuat untuk memberikan kenyamanan saat digunakan sehari-hari maupun saat berolahraga.'
+       )">
+         <img 
+            src="image/Kotsuka Hiking.avif"
+            alt="Produk Kotsuka"
+         >
+       </div>
+</section>
+
+<section id="Produk">
+    <div class="produk-section">
+    <h2>Produk Kami</h2>
+    </div>
+
+
+<div class="produk">
+
+   
+
+    <div class="card">
+
+        <div class="image">
+
+            <img
+                src="image/Kotsuka Hiking.avif"
+                alt="Kotsuka Free Run"
+            >
+
+        </div>
+
+
+        <div class="konten">
+
+            <p class="brand">
+                Kotsuka
+            </p>
+
+            <h3>
+                Kotsuka Free Run
+            </h3>
+
+            <p class="harga">
+                Rp 300.000
+            </p>
+
+            <button
+                class="beli"
+                onclick="BukaPopup(
+                    'image/Kotsuka Hiking.avif',
+                    'Kotsuka Free Run',
+                    'Rp 300.000',
+                    'Kotsuka Free Run dibuat untuk memberikan kenyamanan saat digunakan sehari-hari maupun saat berolahraga.'
+                )"
+            >
+                Lihat Detail
+            </button>
+
+        </div>
+
+    </div>
+
+
+    
+
+    <div class="card">
+
+        <div class="image">
+
+            <img
+                src="image/Kotsuka Football.jpg"
+                alt="Kotsuka Sport"
+            >
+
+        </div>
+
+
+        <div class="konten">
+
+            <p class="brand">
+                Kotsuka
+            </p>
+
+            <h3>
+                Kotsuka Football Sport
+            </h3>
+
+            <p class="harga">
+                Rp 350.000
+            </p>
+
+            <button
+                class="beli"
+                onclick="BukaPopup(
+                    'image/Kotsuka Football.jpg',
+                    'Kotsuka Sport',
+                    'Rp 350.000',
+                    'Kotsuka Sport dirancang untuk memberikan kenyamanan dalam bermain Sepak bola, dirancang dengan mengedepankan kenyamanan pengguna yang tinggi dan kualitas yang terbaik.'
+                )"
+            >
+                Lihat Detail
+            </button>
+
+        </div>
+
+    </div>
+
+
+   
+
+    <div class="card">
+
+        <div class="image">
+
+            <img
+                src="image/Kotsuka Hitam.jpeg"
+                alt="Kotsuka Casual"
+            >
+
+        </div>
+
+
+        <div class="konten">
+
+            <p class="brand">
+                Kotsuka
+            </p>
+
+            <h3>
+                Kotsuka Casual
+            </h3>
+
+            <p class="harga">
+                Rp 400.000
+            </p>
+
+            <button
+                class="beli"
+                onclick="BukaPopup(
+                    'image/Kotsuka Hitam.jpeg',
+                    'Kotsuka Casual',
+                    'Rp 400.000',
+                    'Kotsuka Casual dibuat dengan desain sederhana dan nyaman digunakan sehari-hari dalam beraktivitas.'
+                )"
+            >
+                Lihat Detail
+            </button>
+
+        </div>
+
+    </div>
+
+    <div class="card">
+
+        <div class="image">
+
+            <img
+                src="image/Kotsuka Kalcer.jpeg"
+                alt="Kotsuka Sport"
+            >
+
+        </div>
+
+
+        <div class="konten">
+
+            <p class="brand">
+                Kotsuka
+            </p>
+
+            <h3>
+                Kotsuka Kalcer
+            </h3>
+
+            <p class="harga">
+                Rp 420.000
+            </p>
+
+            <button
+                class="beli"
+                onclick="BukaPopup(
+                    'image/Kotsuka Kalcer.jpeg',
+                    'Kotsuka Kalcer',
+                    'Rp 350.000',
+                    'Kotsuka Sport dirancang untuk memberikan kenyamanan dalam berbagai aktivitas.'
+                )"
+            >
+                Lihat Detail
+            </button>
+
+        </div>
+
+    </div>
+
+    <div class="card">
+
+        <div class="image">
+
+            <img
+                src="image/Kotsuka Marathon.jpg"
+                alt="Kotsuka Sport"
+            >
+
+        </div>
+
+
+        <div class="konten">
+
+            <p class="brand">
+                Kotsuka
+            </p>
+
+            <h3>
+                Kotsuka Marathon
+            </h3>
+
+            <p class="harga">
+                Rp 250.000
+            </p>
+
+            <button
+                class="beli"
+                onclick="BukaPopup(
+                    'image/Kotsuka Marathon.jpg',
+                    'Kotsuka Marathon',
+                    'Rp 350.000',
+                    'Kotsuka Marathon adalah produk dari Kotsuka yang di rancang untuk kegiatan marathon dengan kualitas dan kenyamanan.'
+                )"
+            >
+                Lihat Detail
+            </button>
+
+        </div>
+
+    </div>
+
+    <div class="card">
+
+        <div class="image">
+
+            <img
+                src="image/Kotsuka Run.jpg"
+                alt="Kotsuka Sport"
+            >
+
+        </div>
+
+
+        <div class="konten">
+
+            <p class="brand">
+                Kotsuka
+            </p>
+
+            <h3>
+                Kotsuka Run
+            </h3>
+
+            <p class="harga">
+                Rp 500.000
+            </p>
+
+            <button
+                class="beli"
+                onclick="BukaPopup(
+                    'image/Kotsuka Run.jpg',
+                    'Kotsuka Sport',
+                    'Rp 500.000',
+                    'Kotsuka Run adalah sepatu rancangan yang dipersiapkan khusus untuk berolahraga lari.'
+                )"
+            >
+                Lihat Detail
+            </button>
+
+        </div>
+
+    </div>
+
+    <div class="card">
+
+        <div class="image">
+
+            <img
+                src="image/Kotsuka sampa.jpg"
+                alt="Kotsuka Sport"
+            >
+
+        </div>
+
+
+        <div class="konten">
+
+            <p class="brand">
+                Kotsuka
+            </p>
+
+            <h3>
+                Kotsuka Sampa
+            </h3>
+
+            <p class="harga">
+                Rp 690.000
+            </p>
+
+            <button
+                class="beli"
+                onclick="BukaPopup(
+                    'image/Kotsuka sampa.jpg',
+                    'Kotsuka Sport',
+                    'Rp 690.000',
+                    'Kotsuka Sport dirancang untuk memberikan kenyamanan dalam beraktivitas saat berolahraga atau aktivitas sehari-hari.'
+                )"
+            >
+                Lihat Detail
+            </button>
+
+        </div>
+
+    </div>
+
+    <div class="card">
+
+        <div class="image">
+
+            <img
+                src="image/Kotsuka Sprint.jpg"
+                alt="Kotsuka Sport"
+            >
+
+        </div>
+
+
+        <div class="konten">
+
+            <p class="brand">
+                Kotsuka
+            </p>
+
+            <h3>
+                Kotsuka Style
+            </h3>
+
+            <p class="harga">
+                Rp 990.000
+            </p>
+
+            <button
+                class="beli"
+                onclick="BukaPopup(
+                    'image/Kotsuka Sprint.jpg',
+                    'Kotsuka Style',
+                    'Rp 990.000',
+                    'Kotsuka Style adalah sepatu bergaya modern yang siap digunakan dalam setiap kegiatan dan aktivitas'
+                )"
+            >
+                Lihat Detail
+            </button>
+
+        </div>
+
+    </div>
+
+</div>
+</section>
+
+
+   
+
+
+
+
+<div class="popup-Latar" id="PopupLatar">
+
+    <div class="Popup">
+
+        <button
+            class="Popup-tutup"
+            onclick="TutupPopup()"
+        >
+            ×
+        </button>
+
+        <div class="Popup-Gambar">
+
+            <img
+                id="PopupGambar"
+                class="Popupgambar"
+                src=""
+                alt="Foto Produk"
+            >
+
+        </div>
+
+        <div class="popup-list">
+
+            <p class="Popup-Brand">
+                KOTSUKA
+            </p>
+
+            <h2
+                class="Popup-judul"
+                id="PopupJudul"
+            >
+                Nama Produk
+            </h2>
+
+            <p
+                class="Popup-Harga"
+                id="PopupHarga"
+            >
+                Rp 0
+            </p>
+
+            <p
+                class="Popup-Teks"
+                id="PopupTeks"
+            >
+                Deskripsi produk akan muncul di sini.
+            </p>
+
+           <button class="Popup-Beli" onclick="ProsesCheckout()">
+            Beli Sekarang
+        </button>
+
+        </div>
+
+    </div>
+
+</div>
+
+</section>
+  
+
+  <section class="tentang" id="Tentang">
+
+    <div class="tentang-foto">
+
+        <img 
+            src="image/logop.png"
+            alt="Kotsuka Store"
+        >
+
+    </div>
+
+
+    <div class="tentang-text">
+
+        <p class="tentang-label">
+            TENTANG KOTSUKA
+        </p>
+
+        <h2>
+            Dibuat dari sesuatu
+            yang kamu suka.
+        </h2>
+
+        <p class="tentang-deskripsi">
+            Kotsuka adalah brand yang dimiliki oleh Risyad.
+            Kata Kotsuka terinspirasi dari kata "kau suka".
+            Kami ingin menghadirkan produk yang bukan hanya
+            menarik, tetapi juga nyaman digunakan.
+        </p>
+
+        <a href="#Produk" class="tentang-btn">
+            Lihat Produk
+        </a>
+
+    </div>
+
+</section>
+
+<footer class="footer" id="Kontak">
+
+    <div class="footer-container">
+
+
+        
+
+        <div class="footer-brand">
+
+            <div class="footer-logo">
+
+                <img
+                    src="logop.png"
+                    alt="Logo Kotsuka"
+                >
+
+                <h2>
+                    Kotsuka
+                </h2>
+
+            </div>
+
+
+            <p>
+                Kotsuka adalah brand yang terinspirasi
+                dari kata "kau suka".
+                Kami menghadirkan produk yang nyaman
+                dan menarik untuk digunakan sehari-hari.
+            </p>
+
+        </div>
+
+
+
+      
+
+        <div class="footer-menu">
+
+            <h3>
+                Menu
+            </h3>
+
+            <a href="#Beranda">
+                Beranda
+            </a>
+
+            <a href="#Produk">
+                Produk
+            </a>
+
+            <a href="#Tentang">
+                Tentang Kami
+            </a>
+
+        </div>
+
+
+
+
+        <div class="footer-kontak">
+            <h3>
+                Hubungi Kami
+            </h3>
+            <a href="#">
+                Instagram
+            </a>
+            <a href="#">
+                WhatsApp
+            </a>
+            <a href="#">
+                Email
+            </a>
+        </div>
+    </div>
+    <div class="footer-bottom">
+
+        <p>
+            © 2026 Kotsuka Store.
+            All rights reserved.
+        </p>
+
+        <p>
+            Dibuat oleh Risyad
+        </p>
+
+    </div>
+
+</footer>
+
+
+</section>
+<script src="belajar.js"></script>
+</body>
+</html>

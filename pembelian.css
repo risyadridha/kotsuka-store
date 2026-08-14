@@ -1,0 +1,60 @@
+* { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Segoe UI', sans-serif; }
+body { background-color: #f8fafc; color: #333; }
+
+.navbar { display: flex; justify-content: space-between; align-items: center; padding: 15px 8%; background-color: #ffffff; box-shadow: 0 2px 4px rgba(0,0,0,0.05); position: sticky; top: 0; z-index: 90; }
+.logo { display: flex; align-items: center; gap: 10px; font-weight: 700; font-size: 1.5rem; }
+.ikon-logo { height: 40px; }
+.belanja { text-decoration: none; padding: 10px 18px; border-radius: 8px; font-weight: 600; color: white; transition: 0.2s; }
+
+.checkout-container { padding: 40px 8%; }
+.checkout-grid { display: grid; grid-template-columns: 3fr 2fr; gap: 30px; max-width: 1100px; margin: 0 auto; }
+.checkout-form, .checkout-summary { background: #ffffff; padding: 30px; border-radius: 16px; box-shadow: 0 4px 15px rgba(0,0,0,0.03); border: 1px solid #f1f5f9; }
+
+h2 { font-size: 20px; color: #0f172a; border-bottom: 2px solid #f1f5f9; padding-bottom: 12px; margin-bottom: 25px; }
+.sub-judul { font-size: 16px; color: #475569; margin-bottom: 15px; }
+.garis-tipis { border: none; border-top: 1px solid #f1f5f9; margin: 25px 0; }
+
+.opsi-produk-grid { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 15px; }
+.input-group { display: flex; flex-direction: column; margin-bottom: 15px; }
+.input-group label { font-weight: 600; font-size: 13px; color: #64748b; margin-bottom: 8px; }
+.input-group input, .input-group textarea, .input-group select { padding: 12px; border: 1.5px solid #e2e8f0; border-radius: 8px; font-size: 14px; outline: none; transition: 0.2s; background: #f8fafc; }
+.input-group input:focus, .input-group textarea:focus, .input-group select:focus { border-color: #3b82f6; background: #fff; box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.1); }
+
+/* Custom Radio Button Metode Pembayaran */
+.metode-pembayaran { display: flex; flex-direction: column; gap: 12px; }
+.metode-card { cursor: pointer; }
+.metode-card input[type="radio"] { display: none; }
+.metode-content { padding: 15px; border: 2px solid #e2e8f0; border-radius: 10px; font-weight: 600; color: #475569; transition: 0.2s; background: #fff; }
+.metode-card input[type="radio"]:checked + .metode-content { border-color: #3b82f6; background-color: #eff6ff; color: #1e3a8a; }
+
+/* Ringkasan */
+.produk-summary { display: flex; gap: 15px; align-items: center; background: #f8fafc; padding: 15px; border-radius: 12px; margin-bottom: 20px;}
+.produk-summary img { width: 80px; height: 80px; object-fit: cover; border-radius: 8px; border: 1px solid #e2e8f0; }
+.brand-summary { color: #3b82f6; font-size: 12px; font-weight: bold; letter-spacing: 1px; }
+.info-produk h3 { font-size: 16px; margin: 4px 0; border: none; padding: 0;}
+.harga-summary { font-weight: bold; color: #64748b; }
+
+/* Promo Box */
+.promo-box { display: flex; gap: 10px; margin-top: 15px; }
+.promo-box input { flex: 1; padding: 10px 15px; border: 1.5px solid #e2e8f0; border-radius: 8px; outline: none; }
+.promo-box button { background: #0f172a; color: white; border: none; padding: 10px 20px; border-radius: 8px; font-weight: bold; cursor: pointer; transition: 0.2s; }
+.promo-box button:hover { background: #334155; }
+.pesan-promo { font-size: 13px; margin-top: 8px; color: #10b981; font-weight: 600; }
+
+/* Rincian Biaya */
+.garis-batas { border: none; border-top: 1px dashed #cbd5e1; margin: 20px 0; }
+.rincian-biaya { display: flex; flex-direction: column; gap: 10px; }
+.baris-biaya { display: flex; justify-content: space-between; font-size: 15px; color: #64748b; font-weight: 500; }
+.baris-biaya.diskon { color: #10b981; }
+
+.total-summary { display: flex; justify-content: space-between; align-items: center; margin-bottom: 20px; }
+.total-summary p { font-weight: 600; color: #475569; }
+.total-summary h3 { color: #3b82f6; font-size: 24px; }
+
+.btn-bayar { width: 100%; padding: 16px; background: #25D366; color: white; font-weight: bold; font-size: 16px; border: none; border-radius: 12px; cursor: pointer; transition: 0.2s; box-shadow: 0 4px 10px rgba(37,211,102,0.2); }
+.btn-bayar:hover { background: #1ebe57; transform: translateY(-2px); }
+
+@media (max-width: 800px) {
+    .checkout-grid { grid-template-columns: 1fr; }
+    .opsi-produk-grid { grid-template-columns: 1fr; gap: 0; }
+}
