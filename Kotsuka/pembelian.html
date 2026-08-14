@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Checkout - Kotsuka Store</title>
+    <link rel="stylesheet" href="pembelian.css">
+</head>
+<body>
+
+<header class="navbar">
+    <div class="logo">
+        <img src="image/logop.png" alt="logo kotsuka" class="ikon-logo">
+        <span class="nama-brand">Kotsuka Checkout</span>
+    </div>
+    <a href="index.html" class="belanja" style="background-color: #64748b;">Batal & Kembali</a>
+</header>
+
+<section class="checkout-container">
+    <div class="checkout-grid">
+        
+        <div class="checkout-form">
+            <h2>Detail Pengiriman & Produk</h2>
+            <form id="formCheckout">
+                
+                <div class="opsi-produk-grid">
+                    <div class="input-group">
+                        <label>Ukuran (Size)</label>
+                        <select id="sizeSepatu" required>
+                            <option value="">Pilih Ukuran</option>
+                            <option value="39">Size 39</option>
+                            <option value="40">Size 40</option>
+                            <option value="41">Size 41</option>
+                            <option value="42">Size 42</option>
+                            <option value="43">Size 43</option>
+                            <option value="44">Size 44</option>
+                        </select>
+                    </div>
+
+                    <div class="input-group">
+                        <label>Warna</label>
+                        <select id="warnaSepatu" required>
+                            <option value="">Pilih Warna</option>
+                            <option value="Hitam">Hitam</option>
+                            <option value="Putih">Putih</option>
+                            <option value="Navy">Navy (Biru Gelap)</option>
+                            <option value="Biru">Biru</option>
+                            <option value="Cream">Cream</option>
+                        </select>
+                    </div>
+
+                    <div class="input-group">
+                        <label>Jumlah</label>
+                        <input type="number" id="jumlahSepatu" value="1" min="1" max="10" onchange="HitungTotal()" required>
+                    </div>
+                </div>
+
+                <hr class="garis-tipis">
+
+                <div class="input-group">
+                    <label>Nama Lengkap</label>
+                    <input type="text" id="namaPembeli" placeholder="Masukkan nama kamu..." required>
+                </div>
+                
+                <div class="input-group">
+                    <label>Nomor WhatsApp</label>
+                    <input type="number" id="waPembeli" placeholder="Contoh: 08123456789" required>
+                </div>
+
+                <div class="input-group">
+                    <label>Alamat Lengkap</label>
+                    <textarea id="alamatPembeli" rows="3" placeholder="Nama Jalan, RT/RW, Kecamatan, Kota..." required></textarea>
+                </div>
+
+                <hr class="garis-tipis">
+
+                <h3 class="sub-judul">Pilih Metode Pembayaran</h3>
+                <div class="metode-pembayaran">
+                    <label class="metode-card">
+                        <input type="radio" name="pembayaran" value="Transfer Bank" checked>
+                        <div class="metode-content">
+                            <span>🏦 Transfer Bank (BCA/Mandiri)</span>
+                        </div>
+                    </label>
+
+                    <label class="metode-card">
+                        <input type="radio" name="pembayaran" value="E-Wallet (QRIS)">
+                        <div class="metode-content">
+                            <span>📱 E-Wallet (QRIS/GoPay/Dana)</span>
+                        </div>
+                    </label>
+
+                    <label class="metode-card">
+                        <input type="radio" name="pembayaran" value="COD (Bayar di Tempat)">
+                        <div class="metode-content">
+                            <span>🚚 COD (Bayar di Tempat)</span>
+                        </div>
+                    </label>
+                </div>
+
+            </form>
+        </div>
+
+        <div class="checkout-summary">
+            <h2>Ringkasan Pesanan</h2>
+            
+            <div class="produk-summary">
+                <img id="gambarCheckout" src="" alt="Produk">
+                <div class="info-produk">
+                    <p class="brand-summary">KOTSUKA</p>
+                    <h3 id="namaCheckout">Memuat...</h3>
+                    <p id="hargaSatuan" class="harga-summary">Rp 0</p>
+                </div>
+            </div>
+
+            <div class="promo-box">
+                <input type="text" id="kodePromo" placeholder="Masukkan kode promo...">
+                <button type="button" onclick="CekPromo()">Terapkan</button>
+            </div>
+            <p id="pesanPromo" class="pesan-promo"></p>
+
+            <hr class="garis-batas">
+
+            <div class="rincian-biaya">
+                <div class="baris-biaya">
+                    <span>Subtotal (<span id="teksJumlah">1</span> barang)</span>
+                    <span id="subtotalHarga">Rp 0</span>
+                </div>
+                <div class="baris-biaya diskon" id="barisDiskon" style="display: none;">
+                    <span>Diskon Promo</span>
+                    <span id="nominalDiskon">- Rp 0</span>
+                </div>
+            </div>
+
+            <hr class="garis-batas">
+
+            <div class="total-summary">
+                <p>Total Pembayaran:</p>
+                <h3 id="totalCheckout">Rp 0</h3>
+            </div>
+
+            <button class="btn-bayar" onclick="KirimPesananWA()">Konfirmasi & Pesan via WA</button>
+        </div>
+
+    </div>
+</section>
+
+<script src="pembelian.js"></script>
+</body>
+</html>
